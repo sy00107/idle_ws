@@ -17,11 +17,11 @@ flowchart LR
     H --> I["관절 제어 · CAN"]
 ```
 
-## 연구 포스터
+## 포스터
 
-포스터에는 Qwen의 LoRA 파인튜닝, Phase-Aware 정책 설계, FSM 기반 제어와 실험용 로봇 구성을 정리했다.
+Qwen의 LoRA 파인튜닝, Phase-Aware 정책 설계, FSM 기반 제어와 실험용 로봇 구성을 정리했다.
 
-**[연구 포스터 원본 PDF 보기](docs/poster/idle-research-poster.pdf)**
+
 
 <a href="docs/poster/idle-research-poster.pdf">
   <img src="docs/poster/idle-research-poster.png" width="520" alt="자연어 기반 manipulation을 위한 경량 Phase-Aware 로봇 시스템 연구 포스터">
