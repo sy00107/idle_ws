@@ -17,6 +17,16 @@ flowchart LR
     H --> I["관절 제어 · CAN"]
 ```
 
+## 연구 포스터
+
+포스터에는 Qwen의 LoRA 파인튜닝, Phase-Aware 정책 설계, FSM 기반 제어와 실험용 로봇 구성을 정리했다.
+
+**[연구 포스터 원본 PDF 보기](docs/poster/idle-research-poster.pdf)**
+
+<a href="docs/poster/idle-research-poster.pdf">
+  <img src="docs/poster/idle-research-poster.png" width="520" alt="자연어 기반 manipulation을 위한 경량 Phase-Aware 로봇 시스템 연구 포스터">
+</a>
+
 ## 음성에서 구조화된 명령으로
 
 음성 입력은 Whisper Small로 한국어 텍스트로 변환한다. 텍스트 입력은 같은 파서에 바로 전달한다. 팀에서는 Qwen2.5 기반 명령 파서를 파인튜닝해 한국어 지시를 동작, 대상, 목적지, 공간 관계가 담긴 JSON으로 표현하는 언어 모듈을 구성했다. 이 워크스페이스에는 Whisper Small과 4비트 Qwen2.5-3B-Instruct를 사용하는 추론 경로, 명령 정규화 코드, JSON 스키마를 포함한다. [음성·언어 모듈](src/stt/) · [명령 스키마](src/stt/semantic_command_schema.json)
