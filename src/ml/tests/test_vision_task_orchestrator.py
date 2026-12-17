@@ -136,7 +136,8 @@ def test_build_sim_launch_shell_command_sources_ros_and_uses_model_xml():
     cmd = build_sim_launch_shell_command(Path("/tmp/idle_scene_robot.xml"))
 
     assert "source /opt/ros/humble/setup.bash" in cmd
-    assert "source /home/parkshinyoung/idle_ws/install/setup.bash" in cmd
+    workspace = Path(__file__).resolve().parents[3]
+    assert f"source {workspace}/install/setup.bash" in cmd
     assert "ros2 launch idle_launch sim_pickplace.launch.py" in cmd
     assert "model_xml:=/tmp/idle_scene_robot.xml" in cmd
 

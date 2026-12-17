@@ -34,7 +34,7 @@ flowchart LR
    source install/setup.bash
    ```
 2. **비전 확인.** `CAMERA_DEVICE=1 bash scripts/real_vision_overlay.sh`로 ROS 작업 명령 발행 없이 모델 입력, 인식 오버레이와 장면 JSON을 확인합니다. 카메라 번호와 작업 평면 보정은 실험 장치에 맞춰야 합니다.
-3. **실기 기동.** [실기 체크리스트](BRINGUP_CHECKLIST.md)에 따라 CAN을 설정한 뒤, 별도 터미널에서 `ros2 run can_interface can_bridge_node`와 `ros2 launch idle_launch pick_place_control.launch.py`를 실행합니다. 각 터미널에 빌드한 워크스페이스 환경을 적용합니다. 모터 전원이 인가된 상태에서 브리지를 시작하면 로봇이 홈 방향으로 움직입니다.
+3. **실기 기동.** [실기 체크리스트](BRINGUP_CHECKLIST.md)에 따라 CAN을 설정한 뒤, 별도 터미널에서 `ros2 run can_interface can_bridge_node`와 `ros2 launch idle_launch pick_place_control.launch.py task_presets_yaml_path:="$PWD/param/tuned/task_presets.yaml"`를 실행합니다. 각 터미널에 빌드한 워크스페이스 환경을 적용합니다. 모터 전원이 인가된 상태에서 브리지를 시작하면 로봇이 홈 방향으로 움직입니다.
 4. **작업 투입.** FSM 준비 후 `CAMERA_DEVICE=1 bash scripts/real_text_task.sh '파란 블록을 바구니에 넣어줘'` 또는 `CAMERA_DEVICE=1 bash scripts/real_voice_task.sh`를 실행합니다. 좌표를 직접 전달해 제어 계층을 확인하는 절차는 [실기 Pick-and-Place 문서](RUN_PICKPLACE.md)에 있습니다.
 
 ## 저장소 구성
