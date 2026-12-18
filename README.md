@@ -55,7 +55,7 @@ Qwen의 LoRA 파인튜닝, Phase-Aware 정책 설계, FSM 기반 제어와 실�
 
 | 실기 영상 1 | 실기 영상 2 |
 |---|---|
-| ![작업대 위 블록을 집어 옮기는 로봇 암, 첫 번째 영상](docs/media/pick-place-0084.gif) | ![작업대 위 블록을 집어 옮기는 로봇 암, 두 번째 영상](docs/media/pick-place-0077.gif) |
+| ![작업대 위 블록을 집어 옮기는 로봇 암, 첫 번째 영상](docs/media/pick-place-0084-motion.gif) | ![작업대 위 블록을 집어 옮기는 로봇 암, 두 번째 영상](docs/media/pick-place-0077.gif) |
 
 ## 실행 순서
 
