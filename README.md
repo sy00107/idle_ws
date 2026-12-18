@@ -53,7 +53,7 @@ Qwen의 LoRA 파인튜닝, Phase-Aware 정책 설계, FSM 기반 제어와 실�
 
 작업대 위 블록을 집어 옮기는 로봇 암의 실기 영상이다. 두 영상 모두 2배속으로 재생된다.
 
-| 실기 영상 1 | 실기 영상 2 |
+| put into basket | stack blocks |
 |---|---|
 | ![작업대 위 블록을 집어 옮기는 로봇 암, 첫 번째 영상](docs/media/pick-place-0084-motion.gif) | ![작업대 위 블록을 집어 옮기는 로봇 암, 두 번째 영상](docs/media/pick-place-0077.gif) |
 
