@@ -49,6 +49,14 @@ Qwen의 LoRA 파인튜닝, Phase-Aware 정책 설계, FSM 기반 제어와 실�
 
 실기 구성은 고정 카메라와 보정된 작업 평면을 전제로 한다. 영상은 작업 목표를 결정할 때 사용하고, 실행 중에는 관절 피드백으로 궤적을 추종한다. MuJoCo 구성에서는 인식 결과로 장면을 구성하고 같은 작업 명령 경로를 확인할 수 있다. [MuJoCo 실험 구성](docs/sim_natural_language_task_demo.md)
 
+## 실기 데모
+
+작업대 위 블록을 집어 옮기는 로봇 암의 실기 영상이다. 두 영상 모두 2배속으로 재생된다.
+
+| 실기 영상 1 | 실기 영상 2 |
+|---|---|
+| ![작업대 위 블록을 집어 옮기는 로봇 암, 첫 번째 영상](docs/media/pick-place-0084.gif) | ![작업대 위 블록을 집어 옮기는 로봇 암, 두 번째 영상](docs/media/pick-place-0077.gif) |
+
 ## 실행 순서
 
 Ubuntu 22.04와 ROS 2 Humble을 기준으로 한다. 자연어 작업에는 [비전 의존성](src/ml/requirements.txt), [음성·언어 의존성](src/stt/requirements.txt)과 학습 체크포인트가 필요하다. 기본 Stage 4 체크포인트 경로는 `checkpoints/stage4/best.pt`이며 가중치는 저장소에서 제외한다.
